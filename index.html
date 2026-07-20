@@ -1,62 +1,132 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - SunFlower Simulator</title>
+    <title>Privacy Policy | Sunflower Simulator</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; background-color: #f9fbf9; }
-        .container { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 8px solid #4CAF50; }
-        h1 { color: #2E7D32; border-bottom: 2px solid #e0e0e0; padding-bottom: 10px; }
-        h2 { color: #388E3C; margin-top: 30px; }
-        p { margin-bottom: 15px; }
-        .highlight { color: #1B5E20; fontWeight: bold; }
-        footer { margin-top: 50px; font-size: 0.9em; color: #777; text-align: center; }
-        .back-link { display: inline-block; margin-top: 20px; color: #4CAF50; text-decoration: none; }
+        :root {
+            --primary: #1B5E20;
+            --accent: #FFD700;
+            --bg: #F9FAFB;
+            --text: #263238;
+            --card: #FFFFFF;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 40px;
+            background: var(--card);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-radius: 24px;
+            border-top: 8px solid var(--primary);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 { color: var(--primary); font-size: 2.5rem; margin-bottom: 10px; }
+        h2 { 
+            color: var(--primary); 
+            border-left: 4px solid var(--accent); 
+            padding-left: 15px; 
+            margin-top: 40px;
+            font-size: 1.4rem;
+        }
+        p, li { font-size: 1.05rem; color: #546E7A; }
+        .last-updated { font-style: italic; color: #90A4AE; }
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .section-box {
+            background: #F1F8E9;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy</h1>
-        <p><strong>Last Updated: April 09, 2026</strong></p>
-        
-        <p>Welcome to <strong>SunFlower Simulator</strong>. Your privacy is important to us. This Privacy Policy explains how our mobile application handles information when you use our services.</p>
+        <header>
+            <div class="badge">Legal Compliance 2026</div>
+            <h1>Sunflower Simulator</h1>
+            <p class="last-updated">Last Updated: July 20, 2026</p>
+        </header>
 
-        <h2>1. Information We Collect</h2>
-        <p>SunFlower Simulator is designed to respect your privacy. We do not require you to create an account or provide personal identifiers like your name or email address.</p>
-        <ul>
-            <li><span class="highlight">Local Game Data:</span> We store game-related data (such as your plant's growth stage, level, coins, and inventory) locally on your device using a secure Room Database.</li>
-            <li><span class="highlight">Daily Streak & Timestamps:</span> To provide the "Daily Streak" feature, we record the timestamp of your last login. This data remains on your device.</li>
-            <li><span class="highlight">Device Information:</span> Like most apps, the Google Play Store may collect anonymous technical data (such as device model and OS version) for crash reporting and performance monitoring.</li>
-        </ul>
+        <section>
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Sunflower Simulator</strong> ("we," "our," or "the Game"). We are committed to protecting your privacy while you grow the ultimate garden. This policy explains how we handle your data and ensures compliance with Google Play Store policies.</p>
+        </section>
 
-        <h2>2. Use of Permissions</h2>
-        <p>The app requests specific permissions to enhance your gameplay experience:</p>
-        <ul>
-            <li><strong>Internet Access:</strong> Used for standard Google Play Services and potential future updates.</li>
-            <li><strong>Notifications:</strong> We use notifications to remind you when your sunflower needs water, nutrients, or cleaning. You can opt-out of these at any time via the in-game settings or your device system settings.</li>
-        </ul>
+        <section>
+            <h2>2. Information Collection & Data Safety</h2>
+            <div class="section-box">
+                <p><strong>Local Game Data:</strong> To provide a persistent simulation experience, we store the following data locally on your device using an encrypted SQL database (Room):</p>
+                <ul>
+                    <li>Plant progress (Growth stage, XP, Level, Health).</li>
+                    <li>Virtual Currency (Gold Coins) and Inventory items.</li>
+                    <li>Game Settings (Themes, Pots, Background choices).</li>
+                </ul>
+            </div>
+            <p><strong>Third-Party Data:</strong> The game utilizes third-party services that may collect information used to identify you. This includes:</p>
+            <ul>
+                <li><strong>Advertising ID:</strong> Used by Google AdMob to serve relevant advertisements.</li>
+                <li><strong>Device Metadata:</strong> Used by Google Play Core for in-app updates and stability reviews.</li>
+                <li><strong>Approximate Location:</strong> Used for regional ad targeting and legal jurisdiction compliance.</li>
+            </ul>
+        </section>
 
-        <h2>3. Data Storage and Security</h2>
-        <p>All your progress in SunFlower Simulator is stored <span class="highlight">locally on your device</span>. We do not host your game data on our own servers. This means that if you uninstall the app or clear the app data, your progress will be permanently removed unless backed up via Google Play's automated cloud backup service.</p>
+        <section>
+            <h2>3. Permissions</h2>
+            <p>To function correctly, the Game requests the following permissions:</p>
+            <ul>
+                <li><strong>Internet:</strong> To load ads, check for updates, and process in-app reviews.</li>
+                <li><strong>Notifications:</strong> To remind you when your plant needs water or nutrients.</li>
+                <li><strong>Hardware Acceleration (OpenGL ES 3.1):</strong> Used for high-end 3D rendering of the garden.</li>
+            </ul>
+        </section>
 
-        <h2>4. Third-Party Services</h2>
-        <p>Our app uses third-party services that may collect information used to identify you:</p>
-        <ul>
-            <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
-        </ul>
+        <section>
+            <h2>4. Third-Party Service Providers</h2>
+            <p>We use the following providers to maintain game stability and monetization:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy">Google Play Services</a></li>
+                <li><a href="https://support.google.com/admob/answer/6128543">AdMob</a></li>
+                <li><a href="https://developer.android.com/guide/playcore">Google Play Core</a></li>
+            </ul>
+        </section>
 
-        <h2>5. Children’s Privacy</h2>
-        <p>SunFlower Simulator is a family-friendly game. We do not knowingly collect personally identifiable information from children. If you are a parent and believe your child has provided us with personal data, please contact us.</p>
+        <section>
+            <h2>5. Children’s Privacy & Age Gating</h2>
+            <p>In accordance with global laws (GDPR, CCPA, and Brazil's Digital ECA), Sunflower Simulator implements an <strong>Age Gate</strong>. Features such as personalized advertising are restricted for users identified as minors under the laws of their specific <strong>jurisdiction</strong>.</p>
+        </section>
 
-        <h2>6. Changes to This Policy</h2>
-        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top.</p>
+        <section>
+            <h2>6. Security</h2>
+            <p>We value your trust in providing us your information. We use industry-standard security measures to protect your local game data. However, remember that no method of transmission over the internet, or method of electronic storage is 100% secure.</p>
+        </section>
 
-        <h2>7. Contact Us</h2>
-        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
-        <p class="highlight">teamabhpk@gmail.com</p>
+        <section>
+            <h2>7. Contact Us</h2>
+            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+            <p><strong>Email:</strong> teamabhpk@gmail.com</p>
+        </section>
     </div>
-    <footer>
-        &copy; 2026 AzMeer (SMC Private) Limited All Rights Reserved.
-    </footer>
 </body>
 </html>
